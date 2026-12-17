@@ -1,0 +1,14 @@
+When working on two computers 
+
+Clone the current directory: 
+git clone https://github.com
+
+see what has changed=
+git status 
+
+commit and push to github: 
+git add .
+git commit -m "Sync latest updates from second computer"
+git push
+
+Update your first computer: The next time you sit down at your first computer, simply run git pull to bring it completely up to speed.
