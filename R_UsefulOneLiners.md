@@ -1,17 +1,17 @@
 How to delete files that follow a certain structure (deleting multiple files at once)
-dir_path <- "C:/Users/labadmin/Documents/projects/BSB_ThermalPhysiology/07-respirometry-3pops-2temps/data/raw"
+`dir_path <- "C:/Users/labadmin/Documents/projects/BSB_ThermalPhysiology/07-respirometry-3pops-2temps/data/raw"`
 
 **1. Get all files in all subfolders**
-all_files <- list.files(dir_path, recursive = TRUE, full.names = TRUE)
+`all_files <- list.files(dir_path, recursive = TRUE, full.names = TRUE)`
 
 **2. Keep only the ones that do NOT have "_raw_" in the filename**
-to_delete <- all_files[!grepl("_raw_", basename(all_files))]
+`to_delete <- all_files[!grepl("_raw_", basename(all_files))]`
 
 **3. Check the list first to make sure it looks right**
-print(to_delete)
+`print(to_delete)`
 
 **4. Delete them**
-file.remove(to_delete)
+`file.remove(to_delete)`
 
 
 Reading in files:
