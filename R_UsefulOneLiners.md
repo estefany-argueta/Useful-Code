@@ -14,6 +14,13 @@ How to delete files that follow a certain structure (deleting multiple files at 
 `file.remove(to_delete)`
 
 
+Seeing what files you have: 
+**List all files in the folder with forward slashes**
+`files <- list.files("data/interim", full.names = TRUE)`
+
+**Print cleanly (no quotes or [1] prefixes) so you can copy-paste**
+`cat(files, sep = "\n")`
+
 Reading in files:
 ```
 ##File Path
