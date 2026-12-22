@@ -1,3 +1,4 @@
+## Delete Multiple Files at once
 How to delete files that follow a certain structure (deleting multiple files at once)
 `dir_path <- "C:/Users/labadmin/Documents/projects/BSB_ThermalPhysiology/07-respirometry-3pops-2temps/data/raw"`
 
@@ -13,14 +14,17 @@ How to delete files that follow a certain structure (deleting multiple files at 
 **4. Delete them**
 `file.remove(to_delete)`
 
-
+## List files within a folder 
 Seeing what files you have: 
 **List all files in the folder with forward slashes**
+
 `files <- list.files("data/interim", full.names = TRUE)`
 
 **Print cleanly (no quotes or [1] prefixes) so you can copy-paste**
+
 `cat(files, sep = "\n")`
 
+## Reading in Files
 Reading in files:
 ```
 ##File Path
@@ -34,7 +38,7 @@ How find list the files in a specific folder: `> list.files(path = "data/cleanna
 If you want a code chunk to not show any of the warnings, message when rending rMarkdowns:
 `{R, message=FALSE, warning=FALSE, echo=FALSE}`
 
-### Writing files to output directories
+## Writing files to output directories
 ```
 # Set the directory
 output_dir <- "data/outputexploration"
@@ -52,7 +56,7 @@ write_csv(
 )
 ```
 
-How to write multiple files at once:
+## How to write multiple files at once:
 
 ```
 library(purrr)
